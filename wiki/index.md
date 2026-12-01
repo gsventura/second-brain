@@ -1,7 +1,19 @@
+---
+type: meta
+title: Índice
+status: evergreen
+created: 2026-12-01
+updated: 2026-12-01
+tags:
+  - meta
+  - index
+---
+
 # Índice
 
 Catálogo de todas as páginas do wiki. Ponto de entrada de toda consulta.
-Visão geral: [[overview]] · Atividade: [[log]]
+
+Navegação: [[overview|Visão geral]] · [[hot|Contexto recente]] · [[log|Histórico]]
 
 ## Fontes
 
@@ -15,6 +27,6 @@ _Vazio._
 
 _Vazio._
 
-## Sínteses
+## Perguntas
 
 _Vazio._

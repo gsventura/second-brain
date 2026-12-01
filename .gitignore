@@ -1,4 +1,6 @@
+.vault-meta/
 .obsidian/workspace*.json
 .obsidian/cache
+.mcp.json
 .trash/
 .DS_Store
